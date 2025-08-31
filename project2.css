@@ -1,0 +1,390 @@
+:root{
+    --pink: #e84393;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: .2s linear;
+}
+
+html{
+    font-size: 10px;
+    scroll-behavior: smooth;
+    scroll-padding-top: 60px;
+    overflow-x: hidden;
+}
+
+section{
+    padding: 20px 108px;
+}
+
+.heading{
+    text-align: center;
+    font-size: 4opx;
+    color: #333;
+    padding: 10px;
+    margin: 2opx 0;
+    background: rgba(255, 51, 153, .05);
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 50px;
+    background: #333;
+    color: #fff;
+    padding: 9px 35px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.btn:hover{
+    background: var(--pink);
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    padding: 20px 108px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 5px 10px rgba(0,0,0, .1); 
+}
+
+header .logo{
+    font-size: 30px;
+    color: #333;
+    font-weight: bolder;
+}
+
+header .logo span{
+    color: var(--pink);
+}
+
+header .navbar a{
+    font-size: 20px;
+    padding: 0 15px;
+    color: #666;
+}
+
+header .navbar a:hover{
+    color:var(--pink); 
+}
+
+header .icons a{
+    font-size: 25px;
+    color:#333;
+    margin-left: 15px;
+}
+
+header .icons a:hover{
+    color:var(--pink)
+}
+
+header #toggler{
+    display: none;
+}
+
+header .fa-bars{
+    font-size: 30px;
+    color: #333;
+    border-radius: 50px;
+    padding: 5px 15px;
+    cursor: pointer;
+    border: 1px solid rgba(0,0,0, .3);
+    display: none;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background: url(../javaApps/cake15.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.home .content{
+    max-width: 500px;
+}
+
+.home .content h3{
+    font-size: 60px;
+    color: var(--pink);
+}
+
+.home .content span{
+    font-size: 35px;
+    color: white;
+    padding: 10px 0;
+    line-height: 1.5;
+}
+
+.home .content p{
+    font-size: 15px;
+    color: whitesmoke;
+    padding: 10px 0;
+    line-height: 1.5;
+}
+
+.products .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.products .box-container .box{
+    flex: 1 1 300px;
+    box-shadow: 5px 15px rgba(0,0,0, .1);
+    border-radius: 5px;
+    border: 1px solid rgba(0,0,0, .1);
+    position: relative;
+}
+
+.products .box-container .box .image{
+    position: relative;
+    text-align: center;
+    padding-top: 20px;
+    overflow: hidden;
+}
+
+.products .box-container .box .image img{
+    height: 250px;
+}
+
+.products .box-container .box:hover .image img{
+    transform: scale(1.1);
+}
+
+.products .box-container .box .image .icons{
+    position:absolute;
+    bottom: -70px;
+    left: 0;
+    right: 0;
+    display:flex;
+}
+
+.products .box-container .box:hover .image .icons{
+    bottom: 0;
+}
+
+.products .box-container .box .image .icons a{
+    height: 50px;
+    line-height: 50px;
+    font-size: 20px;
+    width: 50%;
+    background: var(--pink);
+    color: #fff;
+}
+
+.products .box-container .box .image .icons .cart-btn{
+    border-left: 1px solid #fff7;
+    border-right: 1px solid #fff7;
+    width: 100%;
+}
+
+.products .box-container .box .image .icons a:hover{
+    background: #333;
+}
+
+.products .box-container .box .content{
+    padding: 20px;
+    text-align: center;
+}
+
+.products .box-container .box .content h3{
+    font-size: 25px;
+    color: #333;
+}
+
+.products .box-container .box .content .price{
+    font-size: 25px;
+    color: var(--pink);
+    font-weight: bolder;
+    padding-top: 10px;
+}
+
+.products .box-container .box .content .price span{
+    font-size: 15px;
+    color: #999;
+    font-weight: lighter;
+    text-decoration: line-through;
+}
+
+.contact .row{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contact .row form{
+    flex:1 1 400px;
+    padding: 20px 25px;
+    box-shadow: 5px 15px rgba(0,0,0, .1);
+    border: 1px solid rgba(0,0,0, .1);
+    background: #fff;
+    border-radius: .5rem;
+}
+
+.contact .row form .box{
+    padding: 10px;
+    font-size: 17px;
+    color: #333;
+    text-transform: none;
+    border: 1px solid rgba(0,0,0, .1);
+    border-radius: .5rem;
+    margin: 7px 0;
+    width:100%;
+}
+
+.contact .row form .box:focus{
+    background-color: var(--pink);
+}
+
+.contact .row form textarea{
+    height: 150px;
+    resize: none;
+}
+
+.footer .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: pink;
+}
+
+.footer .box-container .box {
+    flex: 1 1 250px;
+}
+
+.footer .box-container .box h3{
+    color:#333;
+    font-size: 25px;
+    padding: 10px 0;
+}
+
+.footer .box-container .box a{
+    display: block;
+    color:#666;
+    font-size: 15px;
+    padding: 10px 0;
+}
+
+.footer .box-container .box a:hover{
+    color: var(--pink);
+    text-decoration: underline;
+}
+
+.footer .credits{
+    text-align: center;
+    padding: 15px;
+    margin-top: 15px;
+    padding-top: 25px;
+    font-size: 20px;
+    color: #333;
+    border: .1rem solid rgba(0,0,0, .1);
+}
+
+.footer .credit span{
+    color: var(--pink);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:991px){
+    html{
+    font-size: 55%;
+}
+
+header{
+    padding: 20px;
+}
+
+section{
+    padding: 20px;
+}
+
+.home{
+    background-position: left;
+}
+
+}
+
+@media (max-width:768px){
+    header .fa-bars{
+        display: block;
+    }
+
+    header .navbar{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        border-top: 1px solid rgba(0,0,0, .1);
+        clip-path: polygon(0 0,100% 0,100% 0,0 0);
+    }
+
+    header #toggler:checked~ .navbar{
+        clip-path: polygon(0 0,100% 0,100% 100%,0% 100%);
+    }
+
+     header .navbar a{
+        margin: 15px;
+        padding: 15px;
+        background: white;
+        border: 1px solid rgba(0,0,0, .1);
+        display: block;
+}
+
+.home .content h3{
+    font-size: 50px;
+}
+
+.home .content span{
+    font-size: 25px;
+}
+
+}
+
+@media (max-width:450px){
+    html{
+    font-size: 50%;
+}
+
+}
